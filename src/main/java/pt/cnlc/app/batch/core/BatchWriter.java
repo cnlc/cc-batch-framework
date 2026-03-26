@@ -1,8 +1,9 @@
 package pt.cnlc.app.batch.core;
 
+import pt.cnlc.app.batch.runtime.BatchExecutionContext;
+
 import java.util.List;
 
 public interface BatchWriter<O> {
-    void writeChunk(List<O> items);
+    void write(List<O> items, BatchExecutionContext context) throws Exception;
 }
-
